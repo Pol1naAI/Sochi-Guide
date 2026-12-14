@@ -40,3 +40,9 @@ ChatGPT was used to explain HTML and CSS concepts, draft English itinerary text 
 ## Project Context
 
 A student project for the Web Communication course.
+
+## Project Links
+
+- [Live Website](https://pol1naai.github.io/Sochi-Guide/)
+- [Project Presentation](https://pol1naai.github.io/Sochi-Guide/presentation/)
+- [GitHub Profile](https://github.com/Pol1naAI)
